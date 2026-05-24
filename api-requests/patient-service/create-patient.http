@@ -1,0 +1,13 @@
+### POST request to create patient
+POST https://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Sam",
+  "email": "abcd@gmail.com",
+  "address": "4th main, HAL road",
+  "dateOfBirth": "2001-01-01",
+  "registeredDate": "2026-01-01"
+}
+
+###
